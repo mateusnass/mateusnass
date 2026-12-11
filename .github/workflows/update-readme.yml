@@ -1,0 +1,25 @@
+name: Atualizar README
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # todo dia 00:00 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/scripts/update-readme.mjs
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: atualiza README" && git push || echo "nada pra commitar"
