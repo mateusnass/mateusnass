@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.t{font-size:18px;font-weight:600;fill:#6495ED}.l{font-size:14px;fill:#c9d1d9}.v{font-size:14px;font-weight:700;fill:#c9d1d9}.m{font-size:11px;fill:#8b949e}</style>
+<rect width="495" height="195" rx="6" fill="#0d1117"/>
+<text x="25" y="35" class="t">Most Used Languages</text>
+<clipPath id="c"><rect x="25" y="55" width="445" height="8" rx="4"/></clipPath><g clip-path="url(#c)"><rect x="25" y="55" width="370.7806781282888" height="8" fill="#3178c6"/><rect x="395.7806781282888" y="55" width="25.894253014646225" height="8" fill="#336790"/><rect x="421.674931142935" y="55" width="22.21425481477033" height="8" fill="#f1e05a"/><rect x="443.88918595770537" y="55" width="11.588244540583402" height="8" fill="#e34c26"/><rect x="455.47743049828875" y="55" width="11.021031426180059" height="8" fill="#663399"/><rect x="466.4984619244688" y="55" width="2" height="8" fill="#b07219"/></g>
+<circle cx="30" cy="90" r="5" fill="#3178c6"/><text x="41" y="95" class="l">TypeScript <tspan class="m">83.3%</tspan></text>
+<circle cx="250" cy="90" r="5" fill="#336790"/><text x="261" y="95" class="l">PLpgSQL <tspan class="m">5.8%</tspan></text>
+<circle cx="30" cy="118" r="5" fill="#f1e05a"/><text x="41" y="123" class="l">JavaScript <tspan class="m">5.0%</tspan></text>
+<circle cx="250" cy="118" r="5" fill="#e34c26"/><text x="261" y="123" class="l">HTML <tspan class="m">2.6%</tspan></text>
+<circle cx="30" cy="146" r="5" fill="#663399"/><text x="41" y="151" class="l">CSS <tspan class="m">2.5%</tspan></text>
+<circle cx="250" cy="146" r="5" fill="#b07219"/><text x="261" y="151" class="l">Java <tspan class="m">0.4%</tspan></text>
+</svg>

@@ -2,21 +2,14 @@
 
   [![Typing SVG](https://readme-typing-svg.demolab.com/?color=6495ED&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Mateus+Nass;I'm+27+years+old;I'm+from+Brazil;I+graduated+in+systems+Development;I+enjoy+Front-End;JavaScript;ReactJS;Be+Welcome!+:%29)](https://git.io/typing-svg)
   
-  <!-- STATS:START -->
-  <div align="center">
-  <img src="https://img.shields.io/badge/Commits-2585-6495ED?style=for-the-badge&labelColor=0D1117&logo=git" />
-  <img src="https://img.shields.io/badge/Repositories-51-6495ED?style=for-the-badge&labelColor=0D1117&logo=github" />
-  <img src="https://img.shields.io/badge/Pull%20Requests-1599-6495ED?style=for-the-badge&labelColor=0D1117&logo=github" />
-  <img src="https://img.shields.io/badge/Stars-1-6495ED?style=for-the-badge&labelColor=0D1117&logo=github" />
-  <br/>
-  <img src="https://img.shields.io/badge/TypeScript-83.3%25-6495ED?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/PLpgSQL-5.8%25-6495ED?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/JavaScript-5.0%25-6495ED?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/HTML-2.6%25-6495ED?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/CSS-2.5%25-6495ED?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Java-0.4%25-6495ED?style=for-the-badge&labelColor=0D1117" />
-  </div>
-  <!-- STATS:END -->
+  <p align="center">
+  <img width="100%" src="assets/activity.svg" alt="Commits nos últimos 12 meses" />
+</p>
+
+<div align="center">
+  <img width="49%" src="assets/stats.svg" alt="Mateus Nass github stats" />
+  <img width="49%" src="assets/langs.svg" alt="Most used languages" />
+</div>
 
   <div align="center">
   <a href="https://instagram.com/mateus.nass" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
