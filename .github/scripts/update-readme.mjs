@@ -58,13 +58,13 @@ export function langsSvg(top) {
 }
 
 export function activitySvg(months) {
-  const W = 1000, H = 300, L = 50, R = 25, T = 60, B = 45;
+  const W = 1000, H = 300, L = 50, R = 25, T = 75, B = 45;
   const max = Math.max(...months.map((m) => m.n), 1);
   const px = (i) => L + (i * (W - L - R)) / (months.length - 1);
   const py = (n) => H - B - (n / max) * (H - T - B);
   const pts = months.map((m, i) => `${px(i)},${py(m.n)}`).join(' ');
   const grid = [0, 0.5, 1].map((f) => `<line x1="${L}" x2="${W - R}" y1="${py(max * f)}" y2="${py(max * f)}" stroke="#21262d"/><text x="${L - 8}" y="${py(max * f) + 4}" class="m" text-anchor="end">${Math.round(max * f)}</text>`).join('');
-  const dots = months.map((m, i) => `<circle cx="${px(i)}" cy="${py(m.n)}" r="4" fill="${C.line}"/><text x="${px(i)}" y="${H - B + 22}" class="m" text-anchor="middle">${m.label}</text>`).join('');
+  const dots = months.map((m, i) => `<circle cx="${px(i)}" cy="${py(m.n)}" r="4" fill="${C.line}"/><text x="${px(i)}" y="${py(m.n) - 10}" class="v" text-anchor="middle">${m.n}</text><text x="${px(i)}" y="${H - B + 22}" class="m" text-anchor="middle">${m.label}</text>`).join('');
   return card(W, H, 'Commits nos últimos 12 meses', `${grid}
 <polygon points="${px(0)},${H - B} ${pts} ${px(months.length - 1)},${H - B}" fill="${C.title}" fill-opacity="0.25"/>
 <polyline points="${pts}" fill="none" stroke="${C.title}" stroke-width="3"/>${dots}`);
