@@ -1,6 +1,6 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=6495ED&height=120&section=header"/>
 
-  [![Typing SVG](https://readme-typing-svg.demolab.com/?color=6495ED&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Mateus+Nass;I'm+27+years+old;I'm+from+Brazil;I+graduated+in+systems+Development;I+enjoy+Front-End;JavaScript;ReactJS;Be+Welcome!+:%29)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com/?color=6495ED&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Mateus+Nass;I'm+27+years+old;I'm+from+Brazil;Graduated+in+Systems+Development;Full+Stack+Developer;TypeScript,+React+and+Node.js;Be+Welcome!+:%29)](https://git.io/typing-svg)
   
   <p align="center">
   <img width="100%" src="assets/activity.svg" alt="Commits nos últimos 12 meses" />
