@@ -2,9 +2,8 @@
 <style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.t{font-size:18px;font-weight:600;fill:#6495ED}.l{font-size:14px;fill:#c9d1d9}.v{font-size:14px;font-weight:700;fill:#c9d1d9}.m{font-size:11px;fill:#8b949e}</style>
 <rect width="495" height="195" rx="6" fill="#0d1117"/>
 <text x="25" y="35" class="t">Mateus Nass' GitHub Stats</text>
-<text x="25" y="70" class="l">⭐  Total Stars:</text><text x="230" y="70" class="v">1</text>
-<text x="25" y="95" class="l">📝  Total Commits:</text><text x="230" y="95" class="v">2.587</text>
-<text x="25" y="120" class="l">🔀  Pull Requests:</text><text x="230" y="120" class="v">1.599</text>
-<text x="25" y="145" class="l">📦  Repositories:</text><text x="230" y="145" class="v">51</text>
-<text x="25" y="170" class="l">🏢  Contributed to:</text><text x="230" y="170" class="v">2</text>
+<text x="25" y="75" class="l">⭐  Total Stars:</text><text x="230" y="75" class="v">1</text>
+<text x="25" y="103" class="l">📝  Total Commits:</text><text x="230" y="103" class="v">2.587</text>
+<text x="25" y="131" class="l">🔀  Pull Requests:</text><text x="230" y="131" class="v">1.599</text>
+<text x="25" y="159" class="l">📦  Repositories:</text><text x="230" y="159" class="v">51</text>
 </svg>
