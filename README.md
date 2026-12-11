@@ -4,9 +4,9 @@
 
 <!-- STATS:START -->
 <div align="center">
-<img src="https://img.shields.io/badge/Commits-656-6495ED?style=for-the-badge&labelColor=0D1117&logo=git" />
+<img src="https://img.shields.io/badge/Commits-2585-6495ED?style=for-the-badge&labelColor=0D1117&logo=git" />
 <img src="https://img.shields.io/badge/Repositories-51-6495ED?style=for-the-badge&labelColor=0D1117&logo=github" />
-<img src="https://img.shields.io/badge/Pull%20Requests-30-6495ED?style=for-the-badge&labelColor=0D1117&logo=github" />
+<img src="https://img.shields.io/badge/Pull%20Requests-1599-6495ED?style=for-the-badge&labelColor=0D1117&logo=github" />
 <img src="https://img.shields.io/badge/Stars-1-6495ED?style=for-the-badge&labelColor=0D1117&logo=github" />
 <br/>
 <img src="https://img.shields.io/badge/TypeScript-83.3%25-6495ED?style=for-the-badge&labelColor=0D1117" />
