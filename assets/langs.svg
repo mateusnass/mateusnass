@@ -2,11 +2,11 @@
 <style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.t{font-size:18px;font-weight:600;fill:#6495ED}.l{font-size:14px;fill:#c9d1d9}.v{font-size:14px;font-weight:700;fill:#c9d1d9}.m{font-size:11px;fill:#8b949e}</style>
 <rect width="495" height="195" rx="6" fill="#0d1117"/>
 <text x="25" y="35" class="t">Most Used Languages</text>
-<clipPath id="c"><rect x="25" y="55" width="445" height="8" rx="4"/></clipPath><g clip-path="url(#c)"><rect x="25" y="55" width="373.8652548611412" height="8" fill="#3178c6"/><rect x="398.8652548611412" y="55" width="24.62680125666392" height="8" fill="#336790"/><rect x="423.4920561178051" y="55" width="21.380316915525313" height="8" fill="#f1e05a"/><rect x="444.8723730333304" y="55" width="11.240528799789786" height="8" fill="#e34c26"/><rect x="456.1129018331202" y="55" width="10.46511311736087" height="8" fill="#663399"/><rect x="466.5780149504811" y="55" width="2" height="8" fill="#b07219"/></g>
+<clipPath id="c"><rect x="25" y="55" width="445" height="8" rx="4"/></clipPath><g clip-path="url(#c)"><rect x="25" y="55" width="373.97716596277036" height="8" fill="#3178c6"/><rect x="398.97716596277036" y="55" width="24.588057708024568" height="8" fill="#336790"/><rect x="423.5652236707949" y="55" width="21.346680823703714" height="8" fill="#f1e05a"/><rect x="444.91190449449863" y="55" width="11.222844896397387" height="8" fill="#e34c26"/><rect x="456.134749390896" y="55" width="10.44864911885562" height="8" fill="#663399"/><rect x="466.5833985097516" y="55" width="2" height="8" fill="#b07219"/></g>
 <circle cx="30" cy="90" r="5" fill="#3178c6"/><text x="41" y="95" class="l">TypeScript <tspan class="m">84.0%</tspan></text>
 <circle cx="250" cy="90" r="5" fill="#336790"/><text x="261" y="95" class="l">PLpgSQL <tspan class="m">5.5%</tspan></text>
 <circle cx="30" cy="118" r="5" fill="#f1e05a"/><text x="41" y="123" class="l">JavaScript <tspan class="m">4.8%</tspan></text>
 <circle cx="250" cy="118" r="5" fill="#e34c26"/><text x="261" y="123" class="l">HTML <tspan class="m">2.5%</tspan></text>
-<circle cx="30" cy="146" r="5" fill="#663399"/><text x="41" y="151" class="l">CSS <tspan class="m">2.4%</tspan></text>
+<circle cx="30" cy="146" r="5" fill="#663399"/><text x="41" y="151" class="l">CSS <tspan class="m">2.3%</tspan></text>
 <circle cx="250" cy="146" r="5" fill="#b07219"/><text x="261" y="151" class="l">Java <tspan class="m">0.4%</tspan></text>
 </svg>
